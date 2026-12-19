@@ -11,12 +11,12 @@ main() {
   )
   local casks=(
     brave-origin bitwarden ghostty spotify chatgpt firefox keka
-    fork intellij-idea visual-studio-code sublime-text dbeaver-community zed
+    fork intellij-idea visual-studio-code sublime-text zed
   )
 
   case "$environment" in
     personal) casks+=(iina discord slack) ;;
-    work) ;;
+    work) casks+=(dbeaver-community) ;;
     *)
       echo "Usage: $0 [personal|work]" >&2
       return 2

@@ -7,14 +7,15 @@ main() {
   local cli_tools=(
     jq q git gh tmux glances thefuck wget curl
     sbt gradle maven scala python node vim wrk cloc grep container
+    pi-coding-agent zsh
   )
   local casks=(
-    brave-origin 1password ghostty spotify chatgpt firefox keka
+    brave-origin bitwarden ghostty spotify chatgpt firefox keka
     fork intellij-idea visual-studio-code sublime-text dbeaver-community zed
   )
 
   case "$environment" in
-    personal) casks+=(iina discord) ;;
+    personal) casks+=(iina discord slack) ;;
     work) ;;
     *)
       echo "Usage: $0 [personal|work]" >&2
